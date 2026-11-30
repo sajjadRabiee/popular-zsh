@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sajjadrabiee.github.io/popular-zsh/sitemap.xml
